@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Generated output
+slices/
+*.empf
+preview_top_view.png
+
+# IDE / Editor
+.kilo/
+
+# Logs
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

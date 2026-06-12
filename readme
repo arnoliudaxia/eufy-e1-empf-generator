@@ -1,0 +1,11 @@
+npm init -y
+npm install pngjs empf-generator
+
+node generate_stack_empf.js
+运行成功后会在同级目录生成：
+
+slices/layer_001.png ~ layer_100.png —— 100 张逐层切片图像
+preview_top_view.png —— 俯视图预览
+stacked_wedge.empf —— 堆叠后的打印文件
+
+
